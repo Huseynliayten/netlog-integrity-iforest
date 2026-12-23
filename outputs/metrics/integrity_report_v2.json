@@ -1,0 +1,16 @@
+{
+  "manifest_build_ms": 39.61,
+  "verify_all_rg_ms": 34.04,
+  "target_tampered_rg": 2,
+  "target_tampered_col": "bytes_sent",
+  "findings": [
+    {
+      "rg": 2,
+      "rg_changed": true,
+      "changed_columns": [
+        "bytes_sent"
+      ]
+    }
+  ],
+  "detected": true
+}

@@ -1,0 +1,70 @@
+{
+  "manifest_timing_ms": {
+    "row_groups_checked": 6,
+    "read_decode_ms": 13.28,
+    "ipc_sha256_ms": 26.09,
+    "total_ms": 39.37,
+    "crypto_share_pct": 66.27
+  },
+  "full_verify_timing_ms": {
+    "row_groups_checked": 6,
+    "read_decode_ms": 13.39,
+    "ipc_sha256_ms": 28.7,
+    "total_ms": 42.08,
+    "crypto_share_pct": 68.19
+  },
+  "selective_verify": {
+    "suspicious_row_groups": [
+      0,
+      1
+    ],
+    "rg_anomaly_rates": [
+      {
+        "rg": 0,
+        "anom_rate": 0.01
+      },
+      {
+        "rg": 1,
+        "anom_rate": 0.01
+      },
+      {
+        "rg": 2,
+        "anom_rate": 0.01
+      },
+      {
+        "rg": 3,
+        "anom_rate": 0.01
+      },
+      {
+        "rg": 4,
+        "anom_rate": 0.01
+      },
+      {
+        "rg": 5,
+        "anom_rate": 0.01
+      }
+    ],
+    "timing_ms": {
+      "row_groups_checked": 2,
+      "read_decode_ms": 3.76,
+      "ipc_sha256_ms": 8.87,
+      "total_ms": 12.63,
+      "crypto_share_pct": 70.25
+    },
+    "time_saved_pct": 69.99,
+    "findings": [],
+    "caught_target_rg": false
+  },
+  "target_tampered_rg": 2,
+  "target_tampered_col": "bytes_sent",
+  "full_findings": [
+    {
+      "rg": 2,
+      "rg_changed": true,
+      "changed_columns": [
+        "bytes_sent"
+      ]
+    }
+  ],
+  "full_detected": true
+}

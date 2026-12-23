@@ -1,0 +1,56 @@
+[
+  {
+    "format": "CSV",
+    "size_mb": 10.55,
+    "write_s": 0.368,
+    "full_read_median_ms": 22.35,
+    "full_read_iqr_ms": 4.52,
+    "proj_read_median_ms": null,
+    "proj_read_iqr_ms": null
+  },
+  {
+    "format": "JSONL",
+    "size_mb": 27.43,
+    "write_s": 0.506,
+    "full_read_median_ms": 888.35,
+    "full_read_iqr_ms": 25.72,
+    "proj_read_median_ms": null,
+    "proj_read_iqr_ms": null
+  },
+  {
+    "format": "Parquet-SNAPPY",
+    "size_mb": 3.02,
+    "write_s": 0.083,
+    "full_read_median_ms": 9.91,
+    "full_read_iqr_ms": 0.84,
+    "proj_read_median_ms": 5.01,
+    "proj_read_iqr_ms": 0.94
+  },
+  {
+    "format": "Parquet-ZSTD",
+    "size_mb": 2.01,
+    "write_s": 0.086,
+    "full_read_median_ms": 9.66,
+    "full_read_iqr_ms": 3.38,
+    "proj_read_median_ms": 7.9,
+    "proj_read_iqr_ms": 0.2
+  },
+  {
+    "format": "Parquet-ZSTD-Unsorted",
+    "size_mb": 2.01,
+    "write_s": 0.097,
+    "full_read_median_ms": 10.0,
+    "full_read_iqr_ms": 1.65,
+    "proj_read_median_ms": 7.35,
+    "proj_read_iqr_ms": 0.75
+  },
+  {
+    "format": "Parquet-ZSTD-Sorted",
+    "size_mb": 1.93,
+    "write_s": 0.106,
+    "full_read_median_ms": 8.31,
+    "full_read_iqr_ms": 0.5,
+    "proj_read_median_ms": 6.27,
+    "proj_read_iqr_ms": 0.62
+  }
+]

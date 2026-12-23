@@ -1,0 +1,128 @@
+{
+  "manifest_timing_ms": {
+    "row_groups_checked": 6,
+    "read_decode_ms": 13.27,
+    "ipc_sha256_ms": 27.06,
+    "total_ms": 40.34,
+    "crypto_share_pct": 67.09
+  },
+  "full_verify_timing_ms": {
+    "row_groups_checked": 6,
+    "read_decode_ms": 10.81,
+    "ipc_sha256_ms": 26.24,
+    "total_ms": 37.05,
+    "crypto_share_pct": 70.83
+  },
+  "target_tampered_rg": 2,
+  "target_tampered_col": "bytes_sent",
+  "full_findings": [
+    {
+      "rg": 2,
+      "rg_changed": true,
+      "changed_columns": [
+        "bytes_sent"
+      ]
+    }
+  ],
+  "full_detected": true,
+  "selective_ablations": {
+    "per_rg_fit_predict_v3": {
+      "selected_row_groups": [
+        0,
+        1
+      ],
+      "rg_anomaly_rates": [
+        {
+          "rg": 0,
+          "anom_rate": 0.01
+        },
+        {
+          "rg": 1,
+          "anom_rate": 0.01
+        },
+        {
+          "rg": 2,
+          "anom_rate": 0.01
+        },
+        {
+          "rg": 3,
+          "anom_rate": 0.01
+        },
+        {
+          "rg": 4,
+          "anom_rate": 0.01
+        },
+        {
+          "rg": 5,
+          "anom_rate": 0.01
+        }
+      ],
+      "timing_ms": {
+        "row_groups_checked": 2,
+        "read_decode_ms": 3.85,
+        "ipc_sha256_ms": 9.64,
+        "total_ms": 13.5,
+        "crypto_share_pct": 71.45
+      },
+      "time_saved_pct": 63.56,
+      "findings": [],
+      "caught_target_rg": false
+    },
+    "global_decision_function_v4": {
+      "selected_row_groups": [
+        1,
+        2
+      ],
+      "rg_score_stats": [
+        {
+          "rg": 0,
+          "mean_score": -0.245335,
+          "p99_score": -0.042474
+        },
+        {
+          "rg": 1,
+          "mean_score": -0.24512,
+          "p99_score": -0.041056
+        },
+        {
+          "rg": 2,
+          "mean_score": -0.125316,
+          "p99_score": 0.020809
+        },
+        {
+          "rg": 3,
+          "mean_score": -0.245448,
+          "p99_score": -0.045237
+        },
+        {
+          "rg": 4,
+          "mean_score": -0.245387,
+          "p99_score": -0.040157
+        },
+        {
+          "rg": 5,
+          "mean_score": -0.246001,
+          "p99_score": -0.04575
+        }
+      ],
+      "timing_ms": {
+        "row_groups_checked": 2,
+        "read_decode_ms": 4.72,
+        "ipc_sha256_ms": 9.29,
+        "total_ms": 14.02,
+        "crypto_share_pct": 66.3
+      },
+      "time_saved_pct": 62.16,
+      "findings": [
+        {
+          "rg": 2,
+          "rg_changed": true,
+          "changed_columns": [
+            "bytes_sent"
+          ]
+        }
+      ],
+      "caught_target_rg": true
+    }
+  }
+}

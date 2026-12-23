@@ -1,0 +1,9 @@
+{
+  "manifest_build_ms": 41.03,
+  "verify_all_rg_ms": 40.91,
+  "target_tampered_rg": 2,
+  "tampered_row_groups": [
+    2
+  ],
+  "detected": true
+}

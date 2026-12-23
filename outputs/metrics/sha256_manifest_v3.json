@@ -1,0 +1,70 @@
+{
+  "file": "netlogs_zstd_sorted.parquet",
+  "monitored_columns": [
+    "bytes_sent",
+    "dst_port"
+  ],
+  "timing_ms": {
+    "row_groups_checked": 6,
+    "read_decode_ms": 13.28,
+    "ipc_sha256_ms": 26.09,
+    "total_ms": 39.37,
+    "crypto_share_pct": 66.27
+  },
+  "row_groups": [
+    {
+      "rg": 0,
+      "rows": 50000,
+      "rg_sha256": "415699cbe37392239ceddf4c0e70d592f67d03f66d95f74aaafee7fe82db8d00",
+      "columns_sha256": {
+        "bytes_sent": "a8ec6220e9c88dbd678e92ee3c34fc9afe96b9afdba982bdcb1cacc735da80bd",
+        "dst_port": "25639c8933d55fb732c11b58e6c013034e1c4a4d2940c4d29931daefb960ce38"
+      }
+    },
+    {
+      "rg": 1,
+      "rows": 50000,
+      "rg_sha256": "67935109cbcdfd3f0d8346c0fe928df558f5fd959f98089f85f904331a5f854e",
+      "columns_sha256": {
+        "bytes_sent": "96f9f28e9bb5cb548ad835f0f735f1ccbc147a0523defd8554ea8a25433363a4",
+        "dst_port": "5e92f7c1a858b2e83505413a58c515a4c3bb768c7dcd523a6bd208f688954907"
+      }
+    },
+    {
+      "rg": 2,
+      "rows": 50000,
+      "rg_sha256": "64413606de8ca193a5be2eb6866404ce2e46c9839b82729b8c2af789eb337df4",
+      "columns_sha256": {
+        "bytes_sent": "94c92a991556ebef75f1d4ce2b4e1ec7677c5fe47af426e98ad1941674ef9a21",
+        "dst_port": "c68c039d8634512419bfff0247f5e91508b9baf98702bec317a2d696fa1a526e"
+      }
+    },
+    {
+      "rg": 3,
+      "rows": 50000,
+      "rg_sha256": "e06b763fa1f197a37826ab92211185f203925b50cc07fe4e3515ea5a253d497c",
+      "columns_sha256": {
+        "bytes_sent": "ddf40a59d67df6a2eaf96aca8ffc17779b3f1567d043ad4c8b38e8c16af9eeed",
+        "dst_port": "d4d25226cc1fb09c07ad33e19e65cded3422da15407fb9d8084048ec4e84e57f"
+      }
+    },
+    {
+      "rg": 4,
+      "rows": 50000,
+      "rg_sha256": "77d5e2e698298bb3218deb37ae7dac995e8e4ee20ff41ee883e98947387c2d63",
+      "columns_sha256": {
+        "bytes_sent": "5122ea449ad9038a3c53b8c2ca4830f9713f5eaca827a61a0a2f2fa3a065dbeb",
+        "dst_port": "5fa1e27ccce6df32ceafa3a980c7c0d3f5e7c1c9e0bdbb0e99130f67c60919d6"
+      }
+    },
+    {
+      "rg": 5,
+      "rows": 50000,
+      "rg_sha256": "4e4a6684d7829a519d8566320858ab49e42755d6fe4370262a16bdf030a2aa1b",
+      "columns_sha256": {
+        "bytes_sent": "238407c08803d149be3e676bf569e90f19ad1b701b938a005bb1ae350469cb4b",
+        "dst_port": "39c9b0def0c8a2d42639633d72895812b64ad3e062f3f02eba4986947797a576"
+      }
+    }
+  ]
+}

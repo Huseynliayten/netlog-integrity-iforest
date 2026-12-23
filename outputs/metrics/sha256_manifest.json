@@ -1,0 +1,36 @@
+{
+  "file": "netlogs_zstd.parquet",
+  "build_ms": 41.03,
+  "row_groups": [
+    {
+      "rg": 0,
+      "rows": 50000,
+      "sha256": "2f1a31ca67fdf1ccf98e22b85c10ef0e8832aa9acaf23c23c8663c61a1149f65"
+    },
+    {
+      "rg": 1,
+      "rows": 50000,
+      "sha256": "021064cb5e5d08289063cbc19585dd54f618138e229086bbe059764ac1b6d1c8"
+    },
+    {
+      "rg": 2,
+      "rows": 50000,
+      "sha256": "b372f6a3deadb9f0f8c609f2b24b4bd4b08597c01f5114d78fcb61026c31f87c"
+    },
+    {
+      "rg": 3,
+      "rows": 50000,
+      "sha256": "75bd35d3e968a0a7eeccbd0d1f19e5b317479cc8f9d6dd1de73a2c517bea4f47"
+    },
+    {
+      "rg": 4,
+      "rows": 50000,
+      "sha256": "e6fde16dfef396406248071f7261035508fc01a42a94990cad7b54f1c47b0ff1"
+    },
+    {
+      "rg": 5,
+      "rows": 50000,
+      "sha256": "4fc917381f3c5f8f49709b7734b9a0047decb5da9ee8aeda94ec1e92cebcc453"
+    }
+  ]
+}

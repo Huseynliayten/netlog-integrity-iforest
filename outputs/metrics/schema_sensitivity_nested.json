@@ -1,0 +1,32 @@
+{
+  "rows": 300000,
+  "row_group_size": 50000,
+  "repeats": 5,
+  "flat_zstd_sorted": {
+    "file": "netlogs_zstd_sorted.parquet",
+    "columns": 6,
+    "size_mb": 1.93,
+    "full_read_median_ms": 6.29,
+    "full_read_iqr_ms": 0.35
+  },
+  "nested_zstd": {
+    "file": "netlogs_zstd_nested.parquet",
+    "columns": 8,
+    "added_list_columns": [
+      "tags",
+      "flags"
+    ],
+    "size_mb": 2.46,
+    "write_median_ms": 185.61,
+    "write_iqr_ms": 2.62,
+    "full_read_median_ms": 24.48,
+    "full_read_iqr_ms": 2.79,
+    "proj_flat_read_median_ms": 7.23,
+    "proj_flat_read_iqr_ms": 1.08
+  },
+  "deltas": {
+    "size_diff_mb": 0.53,
+    "size_change_pct": 27.46,
+    "full_read_change_pct": 289.19
+  }
+}
